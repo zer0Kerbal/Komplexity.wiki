@@ -24,7 +24,7 @@ _Welcome to the Komplexity™ wiki!_
 - [Download](Download)  
 - [Installation](Installation)  
 - [Optional Patches](Optional)  
-- [Dependencies](Dependencies) — [Recommends](Recommends) — [Supports](Supports) — [Suggests]() 
+- [Dependencies](Dependencies) — [Recommends](Recommends) — [Supports](Supports) — [Suggests](Suggests) 
 - [Localization](Localization)  
 - [Support](Support)  
 - [License](License)  
