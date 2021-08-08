@@ -29,6 +29,7 @@ _Welcome to the Komplexity™ wiki!_
 - [Support](Support)  
 - [Licence](License)  
 - [Credit](Credit)  
+- [The Future of Komplexity™](Future)  
 
 <!--
 this file: CC BY-SA 3.0
