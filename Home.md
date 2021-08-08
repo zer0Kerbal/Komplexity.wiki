@@ -21,14 +21,14 @@ _Welcome to the Komplexity™ wiki!_
 - [Tracking Station](Tracking)  
 
 ### Helpful links  
-[Download](Download)  
-[Installation](Installation)  
-[Optional Patches](Optional)  
-[Dependencies](Dependencies)  
-[Localization](Localization)  
-[Support](Support)  
-[Licence](License)  
-[Credit](Credit)  
+- [Download](Download)  
+- [Installation](Installation)  
+- [Optional Patches](Optional)  
+- [Dependencies](Dependencies)  
+- [Localization](Localization)  
+- [Support](Support)  
+- [Licence](License)  
+- [Credit](Credit)  
 
 <!--
 this file: CC BY-SA 3.0
