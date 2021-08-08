@@ -11,7 +11,21 @@ _Welcome to the Komplexity™ wiki!_
 ## Installation
 
 - Use [CKAN][CKAN:url]  
-  [![CKAN][CKAN:img]][CKAN:url] 
+  [![CKAN][CKAN:img]][CKAN:url]  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
 <!-- links -->
 [CKAN:img]:  https://i.postimg.cc/x8XSVg4R/sj507JC.png "CKAN"
