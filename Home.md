@@ -30,8 +30,8 @@ _Welcome to the Komplexity™ wiki!_
 - [License](License)  
 - [Credit](Credit)  
 - [The Future of Komplexity™](Future)  
-- [zer0kerbal](About)  
-  - [Other Mods by](Mods)  
+- [zer0kerbal](https://github.com/zer0Kerbal/zer0Kerbal/blob/zed'K/About.md)  
+  - [Other Mods by](https://github.com/zer0Kerbal/zer0Kerbal/blob/zed'K/ModList.md)  
 
 <!--
 this file: CC BY-SA 3.0
