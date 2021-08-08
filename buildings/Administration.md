@@ -23,4 +23,9 @@
 |               3 |    <u>$563,000</u>     |              5              |             100%             |
 |     total cost: |        $713,000        |                             |                              |
 
-![Administration Building](img/administration.svg "Administration Building")  
+<details>
+           <summary> Image Version</summary>
+           <p> <a href="img/administration.png" target="_blank"><img src="img/administration.png" alt="img/Administration.png"/></a></p>
+![Administration Building](img/administration.png "Administration Building")  
+         </details>
+![Administration Building](img/administration.png "Administration Building")  
