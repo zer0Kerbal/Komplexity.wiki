@@ -1,7 +1,7 @@
 # Todo
 * [ ] - [Administration](Administration)  
-  * [ ] - check numbers
-  * [ ] - tables
+  * [x] - check numbers
+  * [x] - tables
   * [ ] - img
 * [ ] - [Astronaut](Astronaut)  
   * [ ] - check numbers
