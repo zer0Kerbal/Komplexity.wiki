@@ -24,12 +24,14 @@ _Welcome to the Komplexity™ wiki!_
 - [Download](Download)  
 - [Installation](Installation)  
 - [Optional Patches](Optional)  
-- [Dependencies](Dependencies)  
+- [Dependencies](Dependencies) [Recommends](Recommends) [Supports](Supports) [Suggests]() 
 - [Localization](Localization)  
 - [Support](Support)  
-- [Licence](License)  
+- [License](License)  
 - [Credit](Credit)  
 - [The Future of Komplexity™](Future)  
+- [zer0kerbal](About)  
+  - [Other Mods by](Mods)  
 
 <!--
 this file: CC BY-SA 3.0
