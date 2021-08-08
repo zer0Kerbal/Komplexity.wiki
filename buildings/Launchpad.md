@@ -1,4 +1,6 @@
-# Administration
+# Launchpad
+![Launchpad](https://wiki.kerbalspaceprogram.com/images/thumb/5/59/LP22.png/300px-LP22.png)  
+
 | **Level** | **Upgrade Cost** | **Active <br />strategies** | **Maximum <br />Commitment** |
 | :-------------: | :--------------------: | :-------------------------: | :--------------------------: |
 | **start** | $5,000                 | 1                           | 10%                          |
@@ -22,3 +24,8 @@
 |   2 |        $150,000        |              3              |             60%              |
 |               3 |    <u>$563,000</u>     |              5              |             100%             |
 |     total cost: |        $713,000        |                             |                              |
+
+<details>
+  <summary> Image Version</summary>
+  <p> <a href="img/launchpad.png" target="_blank"><img src="img/launchpad.png" alt="img/launchpad.png"/></a></p>
+</details>

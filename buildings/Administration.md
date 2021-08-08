@@ -1,4 +1,6 @@
-# Administration
+# Administration Building
+![Administration Building](https://wiki.kerbalspaceprogram.com/images/thumb/4/45/Administration_Facility.jpg/300px-Administration_Facility.jpg)  
+
 | **Level** | **Upgrade Cost** | **Active <br />strategies** | **Maximum <br />Commitment** |
 | :-------------: | :--------------------: | :-------------------------: | :--------------------------: |
 | **start** | $37,500                 | 1                           | 10%                          |

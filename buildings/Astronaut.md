@@ -1,4 +1,6 @@
-# Administration
+# Astronaut Complex
+![Astronaut Complex](https://wiki.kerbalspaceprogram.com/images/thumb/8/87/ACwFP.jpg/300px-ACwFP.jpg)  
+
 | **Level** | **Upgrade Cost** | **Active <br />strategies** | **Maximum <br />Commitment** |
 | :-------------: | :--------------------: | :-------------------------: | :--------------------------: |
 | **start** | $5,000                 | 1                           | 10%                          |
@@ -22,3 +24,8 @@
 |   2 |        $150,000        |              3              |             60%              |
 |               3 |    <u>$563,000</u>     |              5              |             100%             |
 |     total cost: |        $713,000        |                             |                              |
+
+<details>
+  <summary> Image Version</summary>
+  <p> <a href="img/astronaut.png" target="_blank"><img src="img/astronaut.png" alt="img/astronaut.png"/></a></p>
+</details>

@@ -1,4 +1,6 @@
-# Administration
+# Research and Development
+![Research and Development](https://wiki.kerbalspaceprogram.com/images/thumb/a/a9/R%26Dout.jpg/300px-R%26Dout.jpg)  
+
 | **Level** | **Upgrade Cost** | **Active <br />strategies** | **Maximum <br />Commitment** |
 | :-------------: | :--------------------: | :-------------------------: | :--------------------------: |
 | **start** | $5,000                 | 1                           | 10%                          |
@@ -22,3 +24,8 @@
 |   2 |        $150,000        |              3              |             60%              |
 |               3 |    <u>$563,000</u>     |              5              |             100%             |
 |     total cost: |        $713,000        |                             |                              |
+
+<details>
+  <summary> Image Version</summary>
+  <p> <a href="img/research.png" target="_blank"><img src="img/research.png" alt="img/research.png"/></a></p>
+</details>

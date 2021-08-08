@@ -1,4 +1,5 @@
-# Administration
+# Tracking
+![Tracking](https://wiki.kerbalspaceprogram.com/images/thumb/3/37/TC.jpg/300px-TC.jpg)  
 | **Level** | **Upgrade Cost** | **Active <br />strategies** | **Maximum <br />Commitment** |
 | :-------------: | :--------------------: | :-------------------------: | :--------------------------: |
 | **start** | $5,000                 | 1                           | 10%                          |
@@ -22,3 +23,8 @@
 |   2 |        $150,000        |              3              |             60%              |
 |               3 |    <u>$563,000</u>     |              5              |             100%             |
 |     total cost: |        $713,000        |                             |                              |
+
+<details>
+  <summary> Image Version</summary>
+  <p> <a href="img/tracking.png" target="_blank"><img src="img/tracking.png" alt="img/tracking.png"/></a></p>
+</details>

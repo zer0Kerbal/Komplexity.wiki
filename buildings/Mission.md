@@ -1,4 +1,6 @@
-# Administration
+# Mission Control
+![Mission Control](https://wiki.kerbalspaceprogram.com/images/thumb/8/89/MC_Front.png/300px-MC_Front.png)  
+
 | **Level** | **Upgrade Cost** | **Active <br />strategies** | **Maximum <br />Commitment** |
 | :-------------: | :--------------------: | :-------------------------: | :--------------------------: |
 | **start** | $5,000                 | 1                           | 10%                          |
@@ -22,3 +24,8 @@
 |   2 |        $150,000        |              3              |             60%              |
 |               3 |    <u>$563,000</u>     |              5              |             100%             |
 |     total cost: |        $713,000        |                             |                              |
+
+<details>
+  <summary> Image Version</summary>
+  <p> <a href="img/mission.png" target="_blank"><img src="img/mission.png" alt="img/mission.png"/></a></p>
+</details>

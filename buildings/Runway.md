@@ -1,4 +1,6 @@
-# Administration
+# Runway
+![Runway](https://wiki.kerbalspaceprogram.com/images/thumb/6/60/Runway.jpg/300px-Runway.jpg)  
+
 | **Level** | **Upgrade Cost** | **Active <br />strategies** | **Maximum <br />Commitment** |
 | :-------------: | :--------------------: | :-------------------------: | :--------------------------: |
 | **start** | $5,000                 | 1                           | 10%                          |
@@ -22,3 +24,8 @@
 |   2 |        $150,000        |              3              |             60%              |
 |               3 |    <u>$563,000</u>     |              5              |             100%             |
 |     total cost: |        $713,000        |                             |                              |
+
+<details>
+  <summary> Image Version</summary>
+  <p> <a href="img/runway.png" target="_blank"><img src="img/runway.png" alt="img/runway.png"/></a></p>
+</details>

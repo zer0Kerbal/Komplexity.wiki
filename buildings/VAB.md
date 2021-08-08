@@ -1,4 +1,5 @@
-# Administration
+# Vehicle Assembly Building (VAB)
+![Vehicle Assembly Building (VAB)](https://wiki.kerbalspaceprogram.com/images/thumb/d/da/VABwLP.jpg/300px-VABwLP.jpg)  
 | **Level** | **Upgrade Cost** | **Active <br />strategies** | **Maximum <br />Commitment** |
 | :-------------: | :--------------------: | :-------------------------: | :--------------------------: |
 | **start** | $5,000                 | 1                           | 10%                          |
@@ -22,3 +23,8 @@
 |   2 |        $150,000        |              3              |             60%              |
 |               3 |    <u>$563,000</u>     |              5              |             100%             |
 |     total cost: |        $713,000        |                             |                              |
+
+<details>
+  <summary> Image Version</summary>
+  <p> <a href="img/vab.png" target="_blank"><img src="img/vab.png" alt="img/vab.png"/></a></p>
+</details>
