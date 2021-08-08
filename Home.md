@@ -9,16 +9,16 @@ _Welcome to the Komplexity™ wiki!_
 [Introduction to Komplexity™](Introduction)  
 
 ### Gameplay changes by building
-- [Administration Building](Administration)  
-- [Research & Development](Research)  
-- [Astronaut Complex](Astronaut)  
-- [Vehicle Assembly Building (VAB)](VAB)  
-- [LaunchPad](LaunchPad)  
-- [Spaceplane Hanger (SPH)](SPH)  
-- [Runway](Runway)  
+- [Administration Building](buildings/Administration)  
+- [Research & Development](buildings/Research)  
+- [Astronaut Complex](buildings/Astronaut)  
+- [Vehicle Assembly Building (VAB)](buildings/VAB)  
+- [LaunchPad](buildings/LaunchPad)  
+- [Spaceplane Hanger (SPH)](buildings/SPH)  
+- [Runway](buildings/Runway)  
 ### Disabled by default
-- [Mission Control](Mission)  
-- [Tracking Station](Tracking)  
+- [Mission Control](buildings/Mission)  
+- [Tracking Station](buildings/Tracking)  
 
 ### Helpful links  
 [Download](Download)  
