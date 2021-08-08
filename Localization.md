@@ -9,6 +9,7 @@ updated:
 _Welcome to the Komplexity™ wiki!_
 
 ## Localization
+- none needed.  
 
 <!--
 this file: CC BY-SA 3.0
