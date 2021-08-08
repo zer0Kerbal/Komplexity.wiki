@@ -1,41 +1,50 @@
 # Todo
-* [ ]  - [Administration](Administration)
+* [ ]  - [Administration](Administration)  
+  * [ ]  - check numbers
   * [ ]  - tables
   * [ ]  - img
-* [ ]  - [Astronaut](Astronaut)
+* [ ]  - [Astronaut](Astronaut)  
+  * [ ]  - check numbers
   * [ ]  - tables
   * [ ]  - img
-* [ ]  - [Launchpad](Launchpad)
+* [ ]  - [Launchpad](Launchpad)  
+  * [ ]  - check numbers
   * [ ]  - tables
   * [ ]  - img
-* [ ]  - [Mission](Mission)
+* [ ]  - [Mission](Mission)  
+  * [ ]  - check numbers
   * [ ]  - tables
   * [ ]  - img
-* [ ]  - [Research](Research)
+* [ ]  - [Research](Research)  
+  * [ ]  - check numbers
   * [ ]  - tables
   * [ ]  - img
-* [ ]  - [Runway](Runway)
+* [ ]  - [Runway](Runway)  
+  * [ ]  - check numbers
   * [ ]  - tables
   * [ ]  - img
-* [ ]  - [Space Plane Hanger](SPH)
+* [ ]  - [Space Plane Hanger](SPH)  
+  * [ ]  - check numbers
   * [ ]  - tables
   * [ ]  - img
-* [ ]  - [Tracking](Tracking)
+* [ ]  - [Tracking](Tracking)  
+  * [ ]  - check numbers
   * [ ]  - tables
   * [ ]  - img
-* [ ]  - [Vehicle Assembly Building](VAB)
+* [ ]  - [Vehicle Assembly Building](VAB)  
+  * [ ]  - check numbers
   * [ ]  - tables
   * [ ]  - img
 * [ ]  - [Credit](Credit)  
 * [ ]  - [Dependencies](Dependencies)  
 * [ ]  - [Download](Download)  
-* [ ]  - [Installation](Installation)  
+* [x]  - [Installation](Installation)  
 * [ ]  - [License](License)  
 * [ ]  - [Localization](Localization)  
-* [ ]  - [Optional](Optional)  
+* [x]  - [Optional](Optional)  
 * [ ]  - [Support](Support)  
 * [ ]  - [Future](Future)  
-* [ ]  - [Home](Home)  
-* [ ]  - [Footer](_Footer)  
-* [ ]  - [Sidebar](_Sidebar)  
+* [x]  - [Home](Home)  
+* [x]  - [Footer](_Footer)  
+* [x]  - [Sidebar](_Sidebar)  
 * [ ]  - [Header](_Header)
