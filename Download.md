@@ -11,7 +11,7 @@ _Welcome to the Komplexity™ wiki!_
 ## Download
 <!-- graphical links to downloads -->
 Downloading from Curseforge helps support this mod: [![][CURSFG:img]][CURSFG:url]  
-Available through CKAN and also through:
+Available through [![CKAN][CKAN:img]][CKAN:url] and also through:
 [![][GITHUB:img]][GITHUB:url] [![][SPCDCK:img]][SPCDCK:url] 
 
 <!--- misc logos -->
