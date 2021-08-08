@@ -24,8 +24,6 @@
 |     total cost: |        $713,000        |                             |                              |
 
 <details>
-           <summary> Image Version</summary>
-           <p> <a href="img/administration.png" target="_blank"><img src="img/administration.png" alt="img/Administration.png"/></a></p>
-![Administration Building](img/administration.png "Administration Building")  
-         </details>
-![Administration Building](img/administration.png "Administration Building")  
+  <summary> Image Version</summary>
+  <p> <a href="img/administration.png" target="_blank"><img src="img/administration.png" alt="img/Administration.png"/></a></p>
+</details>
