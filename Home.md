@@ -5,6 +5,8 @@ updated:
  -->
 # 👨‍🚀 Komplexity™
 _Welcome to the Komplexity™ wiki!_
+> Kerbal Space Center building levels spread out to ten levels instead of the stock four levels.  
+> This does not add more building models - still just three; rather adds more levels to existing levels.
 
 [Introduction to Komplexity™](Introduction)  
 
