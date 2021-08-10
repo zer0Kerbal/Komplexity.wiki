@@ -1,5 +1,11 @@
 # Administration Building
-![Administration Building](https://wiki.kerbalspaceprogram.com/images/thumb/4/45/Administration_Facility.jpg/300px-Administration_Facility.jpg)  
+
+
+| ![Administration Building](https://wiki.kerbalspaceprogram.com/images/thumb/6/61/AdministrationBuildingTier1.png/90px-AdministrationBuildingTier1.png) | ![Administration Building](https://wiki.kerbalspaceprogram.com/images/thumb/a/a9/AdministrationBuildingTier2.png/90px-AdministrationBuildingTier2.png) | ![Administration Building](https://wiki.kerbalspaceprogram.com/images/thumb/4/45/Administration_Facility.jpg/190px-Administration_Facility.jpg) |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| Level: 1 - 2 - 3                                             | Level: 4 - 5 - 6                                             | Level: 7 - 8 - 9 - 10                                        |
+
+
 
 | **Level** | **Upgrade Cost** | **Active <br />strategies** | **Maximum <br />Commitment** |
 | :-------------: | :--------------------: | :-------------------------: | :--------------------------: |
