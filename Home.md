@@ -12,7 +12,7 @@ _Welcome to the Komplexity™ wiki!_
 
 ### Gameplay changes by building
 - [Administration Building](Administration)  
-- [Research & Development](Research.md)  
+- [Research & Development](Research)  
 - [Astronaut Complex](Astronaut)  
 - [Vehicle Assembly Building (VAB)](VAB)  
 - [LaunchPad](LaunchPad)  
