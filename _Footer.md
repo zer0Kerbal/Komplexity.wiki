@@ -43,7 +43,7 @@ updated: 24 Apr 202
 [SPRT:url]: https://forum.kerbalspaceprogram.com/index.php?/topic/83212-* "How to get support"
 [SPRT:img]: https://i.postimg.cc/vHP6zmrw/image.png "How to get support"  
 
-[WIKI:license:shld]: https://img.shields.io/badge/Wiki%20License-CC%20SA--BY%204.0-ef9421?style=plastic&labelColor=black&logoColor=ef9421&logo=creativecommons "CC BY-SA 4.0"  
+[WIKI:license:shld]: https://img.shields.io/badge/Wiki%20License-CC%20BY--SA%204.0-ef9421?style=plastic&labelColor=black&logoColor=ef9421&logo=creativecommons "CC BY-SA 4.0"  
 [WIKI:license:logo]: https://licensebuttons.net/i/l/by-sa/transparent/33/66/99/76x22.png "CC BY-SA 4.0"
 [WIKI:license:url]:  https://creativecommons.org/licenses/by-sa/4.0/ "CC-BY-SA-4.0"  
 
