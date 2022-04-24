@@ -1,0 +1,1 @@
+[![Pages](https://img.shields.io/badge/GitHub-Pages-white?style=plastic&labelColor=9cf&logoColor=181717&logo=github)](https://zer0kerbal.github.io/Komplexity/)
