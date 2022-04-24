@@ -3,7 +3,7 @@ Komplexity (KPLX)
 created: 08 Aug 2021
 updated: 24 Apr 202
  -->
-![Latest Komplexity™ Version][SHLD:mod:latest] ![KSP version][SHLD:ksp] ![License GPLv2][SHLD:license]  
+![Latest Komplexity™ Version][SHLD:mod:latest] ![KSP version][SHLD:ksp] ![License][SHLD:license]  
 ####  👨‍🚀 [Komplexity™ Forum][MOD:forum] and [Github Discussion][MOD:disc] — [Contribute][MOD:contrib] — [Issue Tracker][MOD:issues] — [Changelog][MOD:changelog] — [KSP][KSP:website] 👨‍🚀
 [![Administration Building][SHLD:adm]](Administration)
 [![Research & Development][SHLD:rnd]](Research)
@@ -18,7 +18,7 @@ updated: 24 Apr 202
 **red box below is a link to forum post on how to get support**  
 [![How to get support][SPRT:img]][SPRT:url]  
   
-[![Wiki License CC BY-SA 3.0][WIKI:license:shld]][WIKI:license:url] [![][WIKI:license:logo] ][WIKI:license:url]  
+[![Wiki License][WIKI:license:shld]][WIKI:license:url] [![][WIKI:license:logo] ][WIKI:license:url]  
 
 <!-- links -->
 [SHLD:adm]: https://img.shields.io/badge/Administration-44804C?style=plastic "Administration"  
@@ -30,7 +30,6 @@ updated: 24 Apr 202
 [SHLD:run]: https://img.shields.io/badge/Runway-44804C?style=plastic  "Runway"  
 [SHLD:msc]: https://img.shields.io/badge/Mission%20Control-6B320A?style=plastic  "Mission Control"  
 [SHLD:trk]: https://img.shields.io/badge/Tracking%20Station-6B320A?style=plastic  "Tracking Station"  
-
 
 [MOD:disc]:    https://github.com/zer0Kerbal/Komplexity/discussions "Komplexity™ Github Discussion"   
 [MOD:forum]:   https://forum.kerbalspaceprogram.com/index.php?/topic/202749-*/ "Komplexity™ Forum Thread"  
